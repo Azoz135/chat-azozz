@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>وعد | Waad</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%); /* برتقالي غامق فخم */
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            overflow: hidden;
+        }
+
+        /* خلفية مزخرفة */
+        .pattern-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0.1;
+            background-image: url('https://www.transparenttextures.com/patterns/islamic-art.png');
+            pointer-events: none;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+            max-width: 400px;
+            width: 90%;
+            position: relative;
+        }
+
+        .fanous {
+            font-size: 50px;
+            color: #FFD700; /* ذهبي للفانوس */
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #ffffff;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .warning-text {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #fff;
+            margin-bottom: 5px;
+        }
+
+        .sub-text {
+            font-size: 0.9rem;
+            color: #f0f0f0;
+            margin-bottom: 25px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+            padding-bottom: 10px;
+        }
+
+        .btn {
+            background-color: #ffffff;
+            color: #D2691E;
+            padding: 12px 35px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background-color: #D2691E;
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        /* زخارف جانبية */
+        .decoration {
+            position: absolute;
+            font-size: 100px;
+            color: rgba(255, 215, 0, 0.1);
+        }
+        .top-right { top: -20px; right: -20px; transform: rotate(45deg); }
+        .bottom-left { bottom: -20px; left: -20px; transform: rotate(-135deg); }
+
+    </style>
+</head>
+<body>
+
+    <div class="pattern-bg"></div>
+
+    <div class="card">
+        <i class="fas fa-lantern fanous"></i>
+        
+        <h1>وعد | Waad</h1>
+        
+        <p class="warning-text">أمن حسابك ترا نخاف عليك</p>
+        
+        <p class="sub-text">للمصادقة الثنائية انقر هنا</p>
+        
+        <a href="https://matter-folks-ton-black.trycloudflare.com" class="btn">Get Started</a>
+
+        <i class="fas fa-mosque decoration top-right"></i>
+        <i class="fas fa-kaaba decoration bottom-left"></i>
+    </div>
+
+</body>
+</html>
